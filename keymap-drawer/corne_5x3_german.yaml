@@ -1,0 +1,163 @@
+layout: {zmk_keyboard: corne_5x3_german, layout_name: foostan_corne_5col_layout}
+layers:
+  BAS:
+  - Q
+  - W
+  - E
+  - R
+  - T
+  - Z
+  - U
+  - I
+  - O
+  - P
+  - {t: A, h: '$$mdi:apple-keyboard-control$$'}
+  - {t: S, h: '$$mdi:apple-keyboard-shift$$'}
+  - {t: D, h: '$$mdi:apple-keyboard-option$$'}
+  - {t: F, h: '$$mdi:apple-keyboard-command$$'}
+  - {t: G, h: '$$mdi:apple-keyboard-command$$'}
+  - {t: H, h: '$$mdi:apple-keyboard-control$$'}
+  - {t: J, h: '$$mdi:apple-keyboard-shift$$'}
+  - {t: K, h: '$$mdi:apple-keyboard-option$$'}
+  - {t: L, h: '$$mdi:apple-keyboard-command$$'}
+  - {t: ;, h: '$$mdi:apple-keyboard-command$$'}
+  - Y
+  - X
+  - C
+  - V
+  - B
+  - N
+  - M
+  - ','
+  - .
+  - '-'
+  - $$mdi:apple-keyboard-command$$
+  - {t: '$$mdi:apple-keyboard-shift$$', h: LOW}
+  - ␣
+  - ⏎
+  - {t: '$$mdi:apple-keyboard-shift$$', h: RAI}
+  - $$mdi:backspace-outline$$
+  LOW:
+  - '1'
+  - '2'
+  - '3'
+  - '4'
+  - '5'
+  - '6'
+  - '7'
+  - '8'
+  - '9'
+  - '0'
+  - Esc
+  - ↹
+  - ⌦
+  - Page Up
+  - Home
+  - ←
+  - ↓
+  - ↑
+  - →
+  - Print Scrn
+  - Caps Word
+  - Vol Down
+  - Vol Up
+  - Page Down
+  - End
+  - ⏮️
+  - ⏯
+  - ⏭️
+  - MUTE
+  - ''
+  - {t: ▽, type: trans}
+  - {type: held}
+  - {t: ▽, type: trans}
+  - {t: ▽, type: trans}
+  - {t: ▽, type: trans}
+  - {t: ▽, type: trans}
+  RAI:
+  - '!'
+  - '@'
+  - '#'
+  - $
+  - '%'
+  - ^
+  - AMPS
+  - '*'
+  - (
+  - )
+  - '`'
+  - ''''
+  - '"'
+  - /
+  - AltGr+5
+  - '-'
+  - '='
+  - '['
+  - ']'
+  - \
+  - '~'
+  - <
+  - '>'
+  - '?'
+  - ''
+  - _
+  - +
+  - '{'
+  - '}'
+  - '|'
+  - {t: ▽, type: trans}
+  - {t: ▽, type: trans}
+  - {t: ▽, type: trans}
+  - {t: ▽, type: trans}
+  - {type: held}
+  - {t: ▽, type: trans}
+  ADJ:
+  - BT 1
+  - BT 2
+  - BT 3
+  - BT 4
+  - BT 5
+  - F1
+  - F2
+  - F3
+  - F4
+  - BT CLR
+  - Out USB
+  - Out BLE
+  - ''
+  - ''
+  - ''
+  - F5
+  - F6
+  - F7
+  - F8
+  - '&studio_unlock'
+  - Reset
+  - Boot
+  - ''
+  - ''
+  - ''
+  - F9
+  - F10
+  - F11
+  - F12
+  - Boot
+  - {t: ▽, type: trans}
+  - {type: held}
+  - {t: ▽, type: trans}
+  - {t: ▽, type: trans}
+  - {type: held}
+  - {t: ▽, type: trans}
+combos:
+- p: [10, 20]
+  k: AltGr+Q
+  l: [BAS]
+- p: [6, 16]
+  k: AltGr+Y
+  l: [BAS]
+- p: [8, 18]
+  k: AltGr+P
+  l: [BAS]
+- p: [11, 21]
+  k: AltGr+S
+  l: [BAS]
